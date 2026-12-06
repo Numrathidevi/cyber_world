@@ -1,0 +1,8 @@
+{
+  "name": "AI Scam Shield",
+  "description": "Accessible, privacy-first digital scam detection and incident guidance tool for messages, URLs, emails, screenshots, and QR codes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

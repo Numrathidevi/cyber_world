@@ -1,0 +1,115 @@
+{
+  "version": "1.0.0",
+  "textSignals": {
+    "urgency": {
+      "weight": 18,
+      "patterns": [
+        "\\burgent(ly)?\\b",
+        "\\bimmediately\\b",
+        "\\bact now\\b",
+        "\\bwithin\\s+(1|2|3|4|6|12|24|48)\\s*(hour|hr|hrs|hours|minute|minutes|mins)\\b",
+        "\\bexpir(e|es|ing|ed)\\s+(today|soon|tonight|shortly|in\\s+\\d+)\\b",
+        "\\blast\\s+(chance|warning|reminder|notice)\\b",
+        "\\bfinal\\s+(notice|warning|reminder)\\b",
+        "\\btoday\\s+only\\b",
+        "\\bdisconnect(ed|ion)?\\s+(tonight|today|soon)\\b"
+      ]
+    },
+    "threats": {
+      "weight": 22,
+      "patterns": [
+        "\\baccount\\s+(will\\s+be\\s+)?(suspend(ed)?|block(ed)?|freez(e|ed|en)?|clos(e|ed)|terminat(e|ed)|deactivat(e|ed))\\b",
+        "\\blegal\\s+(action|notice|proceedings)\\b",
+        "\\barrest\\s+(warrant|order)?\\b",
+        "\\bpolice\\s+(complaint|case|fir)\\b",
+        "\\bcourt\\s+(summon|notice|order)\\b",
+        "\\btax\\s+(evasion|penalty|raid|seizure)\\b",
+        "\\bpower\\s+(cut|disconnected)\\b",
+        "\\bsim\\s+(card\\s+)?(will\\s+be\\s+)?block(ed)?\\b",
+        "\\bpenalty\\b"
+      ]
+    },
+    "credentialRequest": {
+      "weight": 30,
+      "patterns": [
+        "\\b(share|send|enter|provide|verify|confirm|update|submit)\\s+(your\\s+)?(otp|pin|mpin|upi\\s*pin|cvv|password|passcode|netbanking|card\\s*number|atm\\s*pin)\\b",
+        "\\b(otp|pin|cvv|mpin)\\s*(is\\s+)?required\\b",
+        "\\bkyc\\s*(update|verify|verification|pending|expired|suspend)\\b",
+        "\\bupdate\\s+(your\\s+)?(pan|aadhaar|aadhar|kyc)\\b",
+        "\\bre-?activate\\s+(your\\s+)?(account|card|wallet)\\b"
+      ]
+    },
+    "paymentRequest": {
+      "weight": 26,
+      "patterns": [
+        "\\b(pay|send|transfer|deposit)\\s+(rs\\.?|inr|usd|\\$|₹)?\\s*\\d+\\b",
+        "\\b(registration|processing|verification|clearance|customs|delivery)\\s*(fee|charge|charges)\\b",
+        "\\bgift\\s*card(s)?\\b",
+        "\\b(bitcoin|btc|usdt|crypto|ethereum)\\s*(wallet|address|transfer|payment)\\b",
+        "\\bscan\\s+(the\\s+)?qr\\s*(code)?\\s*(to\\s+)?(receive|claim|get)\\b",
+        "\\benter\\s+(your\\s+)?upi\\s*pin\\s+to\\s+(receive|claim)\\b",
+        "\\bcollect\\s+request\\b"
+      ]
+    },
+    "fakeReward": {
+      "weight": 22,
+      "patterns": [
+        "\\b(congratulations|congrats)[!,.\\s]+you\\s+(have\\s+)?(won|selected|chosen)\\b",
+        "\\b(lottery|jackpot|lucky\\s+draw|prize\\s+money|cash\\s+prize)\\b",
+        "\\bclaim\\s+(your\\s+)?(free|prize|reward|bonus|refund|cashback)\\b",
+        "\\b100%\\s+(free|guaranteed|risk[-\\s]?free)\\b",
+        "\\bdouble\\s+your\\s+(money|investment|income)\\b",
+        "\\bearn\\s+(rs\\.?|₹|\\$)?\\s*\\d{3,6}\\s*(per|a|/)\\s*(day|hour|week)\\b",
+        "\\bwork\\s+from\\s+home\\b.*\\b(daily|weekly)\\s*(income|payout|salary)\\b",
+        "\\bpart[-\\s]?time\\s+job\\b.*\\b(telegram|whatsapp)\\b"
+      ]
+    },
+    "impersonation": {
+      "weight": 18,
+      "patterns": [
+        "\\b(rbi|reserve\\s+bank|income\\s+tax|cbi|ncb|trai|cyber\\s+cell|customs\\s+department)\\b",
+        "\\b(sbi|hdfc|icici|axis\\s+bank|kotak|paytm|phonepe|gpay|amazon|flipkart|fedex|dhl|india\\s+post|irctc|epfo|uidai)\\b.*\\b(kyc|suspend|block|verify|click|link|update|parcel|seized)\\b",
+        "\\bdear\\s+(customer|user|valued\\s+member|account\\s+holder)\\b"
+      ]
+    },
+    "isolation": {
+      "weight": 24,
+      "patterns": [
+        "\\bdo\\s+not\\s+(tell|inform|share\\s+this\\s+with)\\s+(anyone|family|friends|bank)\\b",
+        "\\bkeep\\s+(this|it)\\s+(secret|confidential|between\\s+us)\\b",
+        "\\bdigital\\s+arrest\\b",
+        "\\bstay\\s+on\\s+(the\\s+)?(call|video|skype|whatsapp)\\b"
+      ]
+    }
+  },
+  "legitimateSafetyDisclaimers": [
+    "\\b(never|do\\s+not|don't)\\s+share\\s+(this\\s+)?(otp|pin|cvv|password|mpin)\\s+(with\\s+)?anyone\\b",
+    "\\bfor\\s+security\\s+reasons,?\\s+never\\s+share\\b",
+    "\\bif\\s+(you\\s+)?did\\s+not\\s+(request|initiate|make)\\s+this\\b",
+    "\\bvalid\\s+for\\s+\\d+\\s+minutes\\b.*\\bnever\\s+share\\b",
+    "\\b(bank|staff|representative|employee)\\s+(will\\s+)?never\\s+ask\\s+for\\s+(your\\s+)?(otp|pin|password|cvv)\\b",
+    "\\bcredited\\s+to\\s+your\\s+a/c\\b",
+    "\\bdebited\\s+from\\s+your\\s+a/c\\b",
+    "\\bavailable\\s+bal(ance)?\\b"
+  ],
+  "riskyEmailExtensions": [
+    ".exe",
+    ".scr",
+    ".bat",
+    ".cmd",
+    ".vbs",
+    ".vbe",
+    ".js",
+    ".jse",
+    ".ps1",
+    ".msi",
+    ".iso",
+    ".img",
+    ".apk",
+    ".jar",
+    ".hta",
+    ".lnk",
+    ".html",
+    ".htm"
+  ]
+}

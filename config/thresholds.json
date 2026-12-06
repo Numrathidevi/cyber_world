@@ -1,0 +1,34 @@
+{
+  "version": "1.0.0",
+  "weights": {
+    "textRules": 0.42,
+    "urlAnalysis": 0.28,
+    "emailAuth": 0.15,
+    "mlModel": 0.15
+  },
+  "riskLevels": {
+    "lowMax": 24,
+    "mediumMax": 54,
+    "highMax": 79
+  },
+  "blocklistOverrideMinScore": 85,
+  "conflictSpreadThreshold": 35,
+  "limits": {
+    "maxTextLength": 15000,
+    "maxUrlLength": 2048,
+    "maxEmailLength": 40000,
+    "maxImageBase64Bytes": 5242880,
+    "maxRedirects": 2,
+    "maxSandboxDownloadBytes": 262144,
+    "externalApiTimeoutMs": 4500,
+    "llmTimeoutMs": 7000
+  },
+  "cache": {
+    "maxEntries": 256,
+    "ttlMs": 1800000
+  },
+  "rateLimit": {
+    "windowMs": 60000,
+    "maxRequestsPerWindow": 60
+  }
+}
